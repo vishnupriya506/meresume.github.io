@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Portfolio — Vishnu Priya</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #0b3d91, #1f6feb);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 42px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Navigation */
+nav {
+    background: #062a63;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* Section Layout */
+section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+h2 {
+    color: #0b3d91;
+    border-bottom: 3px solid #0b3d91;
+    padding-bottom: 5px;
+}
+
+/* Cards */
+.card {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Skills Grid */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 15px;
+}
+
+.skill-box {
+    background: #0b3d91;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer {
+    background: #0b3d91;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Vishnu Priya</h1>
+    <p>ECE Student | Future VLSI Engineer</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>Career Objective</h2>
+    <div class="card">
+        <p>
+            Highly motivated and dedicated student seeking an entry-level
+            position to utilize my skills and knowledge while contributing
+            to the growth of the organization.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="card skills">
+        <div class="skill-box">C Programming</div>
+        <div class="skill-box">Java</div>
+        <div class="skill-box">Python</div>
+        <div class="skill-box">Digital Electronics</div>
+        <div class="skill-box">HTML & CSS</div>
+        <div class="skill-box">Problem Solving</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Digital Clock</h3>
+        <p>Designed a digital clock using electronic components.</p>
+
+        <h3>Student Portfolio Website</h3>
+        <p>Developed a personal portfolio using HTML and CSS.</p>
+    </div>
+</section>
+
+<section id="education">
+    <h2>Education</h2>
+    <div class="card">
+        <p><b>B.Tech — ECE</b><br>KITSW — CGPA: 9.19</p>
+        <p><b>PUC</b><br>RGUKT — CGPA: 8.1</p>
+        <p><b>SSC</b><br>SR National High School — CGPA: 10</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p>Email: yourmail@gmail.com</p>
+        <p>Phone: 9876543210</p>
+        <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Vishnu Priya | Portfolio Resume</p>
+</footer>
+
+</body>
+</html>
